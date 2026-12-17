@@ -89,8 +89,10 @@ and set the idle frame at once; blocks received while nobody had the
 device open are dropped at the open. Step 0 or unloading the module
 stops it. Off by default: the 7362 SL runs as before.
 
-For the FRITZ!Box 7490, whose FPGA takes the box's WLAN coprocessor down
-once the frames stop (*observed* 2026-12-16; openDECTcell
+For the FRITZ!Box 7490, whose FPGA takes the box's WLAN coprocessor (the
+WASP, booted by https://github.com/OKDaG/avm-wasp) down once the frames
+stop: booted again it runs at best with 2.4 GHz, never with 5 GHz, until
+the box reboots (*observed* 2026-12-16; openDECTcell
 `docs/models/7490-DECT-analysis.md` §5b). The engine's timers keep
 running with it (`poll_us`).
 
